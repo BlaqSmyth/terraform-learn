@@ -7,3 +7,9 @@
 
 #  terraform variable files
 *.tfvars
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+*.auto.tfvars

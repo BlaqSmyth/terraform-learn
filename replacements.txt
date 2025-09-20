@@ -1,0 +1,2 @@
+regex:^\s*access_key\s*=\s*".*"$==>access_key = "REDACTED"
+regex:^\s*secret_key\s*=\s*".*"$==>secret_key = "REDACTED"
