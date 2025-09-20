@@ -1,7 +1,5 @@
 provider "aws" {
     region = "eu-west-1"
-
-
 }
 
 variable vpc_cidr_block {}
